@@ -16,488 +16,526 @@ export default {
     ActividadController,
   },
   data: () => ({
-    parrafo: {
-      tema: 'Comprendiendo el diseño de presupuestos y estrategias de ahorro',
-      titulo: 'Completar frases',
-      introduccion:
-        '<b> Objetivo:</b> identificar conceptos clave relacionados con el presupuesto personal, la cultura del ahorro y la planificación financiera.',
-      instruccion:
-        'Complete correctamente los enunciados con la palabra que falta según los contenidos estudiados en el componente formativo.',
-      imagen: require('@/assets/actividad/imagen5.png'),
-      barajarPreguntas: true,
-      textos: [
-        {
-          id: 1,
-          texto:
-            'El [respuesta] personal es una herramienta que permite proyectar ingresos y egresos para mantener la estabilidad económica.',
-          respuesta: 'presupuesto',
-        },
-        {
-          id: 2,
-          texto:
-            'La constancia en el cumplimiento del presupuesto refleja un alto nivel de [respuesta] financiera.',
-          respuesta: 'disciplina',
-        },
-        {
-          id: 3,
-          texto:
-            'Ahorrar no es lo que sobra, sino lo que se [respuesta] guardar antes de gastar.',
-          respuesta: 'planifica',
-        },
-        {
-          id: 4,
-          texto:
-            'Un gasto innecesario que puede eliminarse sin afectar la calidad de vida básica se denomina gasto [respuesta].',
-          respuesta: 'discrecional',
-        },
-        {
-          id: 5,
-          texto:
-            'La cultura del ahorro promueve el uso responsable de los [respuesta] disponibles.',
-          respuesta: 'recursos',
-        },
-        {
-          id: 6,
-          texto:
-            'El estado de [respuesta] personales permite analizar la relación entre ingresos y egresos en un periodo determinado.',
-          respuesta: 'resultados',
-        },
-        {
-          id: 7,
-          texto:
-            'Cuando los ingresos son mayores que los egresos se generan una [respuesta] que puede destinarse al ahorro.',
-          respuesta: 'utilidad',
-        },
-        {
-          id: 8,
-          texto:
-            'Uno de los beneficios de ejecutar un presupuesto es la reducción del [respuesta] financiero.',
-          respuesta: 'estrés',
-        },
-        {
-          id: 9,
-          texto:
-            'Evitar gastos impulsivos y mantener límites presupuestales refleja [respuesta] financiera.',
-          respuesta: 'disciplina',
-        },
-        {
-          id: 10,
-          texto:
-            'Contar con un fondo de [respuesta] permite enfrentar gastos inesperados sin afectar el presupuesto.',
-          respuesta: 'emergencia',
-        },
-      ],
-    },
     cuestionario: {
       tema: 'Nombre del CF',
       titulo: 'Cuestionario',
       introduccion:
-        '<b> Objetivo:</b> Evaluar la comprensión y el uso adecuado de las herramientas básicas en la ventana <em>Board</em> del <em>software</em> EAGLE.',
+        '<b> Objetivo:</b> verificar la comprensión de los tipos y elementos del brief publicitario, los objetivos y mensajes de campaña, y la segmentación de mercados industriales y de consumidores.',
       barajarPreguntas: true,
-      titulo_aprobado: '¡BUEN TRABAJO!..',
-      titulo_reprobado: 'VUELVA A INTENTARLO..',
+      titulo_aprobado: '¡BUEN TRABAJO!',
+      titulo_reprobado: 'VUELVA A INTENTARLO',
       preguntas: [
         {
           id: 1,
           texto:
-            '¿Cuál es la función principal de la herramienta <em>Layer</em> en la ventana <em>Board</em>?',
+            'Una empresa contrata por primera vez una agencia publicitaria. ¿Qué documento permite diagnosticar su situación general?',
           imagen: require('@/assets/actividad/imagen1.png'),
           barajarRespuestas: true,
           opciones: [
             {
               id: 'a',
-              texto: '<em>Layer</em>',
+              texto: '*Brief* de campaña táctica.',
               esCorrecta: false,
             },
-            {
-              id: 'b',
-              texto:
-                'Seleccionar y editar capas que identifican márgenes, pistas y componentes.',
-              esCorrecta: true,
-            },
-            {
-              id: 'c',
-              texto: 'Ajustar automáticamente las pistas de cada componente.',
-              esCorrecta: false,
-            },
-            {
-              id: 'd',
-              texto: 'Modificar el tamaño de los componentes.',
-              esCorrecta: false,
-            },
+            { id: 'b', texto: '*Brief* de primer contacto.', esCorrecta: true },
+            { id: 'c', texto: 'Cronograma de piezas.', esCorrecta: false },
+            { id: 'd', texto: 'Guía de ejecución gráfica.', esCorrecta: false },
           ],
-          mensaje_correcto: '¡Muy bien! Ha acertado la respuesta.',
-          mensaje_incorrecto: 'Lo sentimos, su respuesta no es la correcta.',
+          mensaje_correcto:
+            'Se evidencia una adecuada comprensión de la estructura del *brief* y la segmentación del mercado.',
+          mensaje_incorrecto:
+            'Se recomienda revisar los tipos de *brief* y el proceso de segmentación para fortalecer la comprensión del componente.',
         },
         {
           id: 2,
           texto:
-            '¿Qué herramienta permite agregar texto en la ventana <em>Board</em>?',
-          imagen: require('@/assets/actividad/imagen1.png'),
+            '¿Quién debe reunir inicialmente la información para elaborar el *brief*, según el componente?',
+          imagen: require('@/assets/actividad/imagen2.png'),
           barajarRespuestas: true,
           opciones: [
-            {
-              id: 'a',
-              texto: '<em>Layer</em>',
-              esCorrecta: false,
-            },
-            {
-              id: 'b',
-              texto: '<em>Auto</em>',
-              esCorrecta: false,
-            },
+            { id: 'a', texto: 'El público objetivo.', esCorrecta: false },
+            { id: 'b', texto: 'El proveedor de impresión.', esCorrecta: false },
             {
               id: 'c',
-              texto: '<em>Text</em>',
+              texto: 'El departamento de mercadeo de la empresa.',
               esCorrecta: true,
             },
             {
               id: 'd',
-              texto: '<em>Route</em>',
+              texto: 'Los medios de comunicación.',
               esCorrecta: false,
             },
           ],
-          mensaje_correcto: '¡Muy bien! Ha acertado la respuesta.',
-          mensaje_incorrecto: 'Lo sentimos, su respuesta no es la correcta.',
+          mensaje_correcto:
+            'Se evidencia una adecuada comprensión de la estructura del *brief* y la segmentación del mercado.',
+          mensaje_incorrecto:
+            'Se recomienda revisar los tipos de *brief* y el proceso de segmentación para fortalecer la comprensión del componente.',
         },
         {
           id: 3,
-          texto: '¿Para qué sirve la herramienta <em>Show</em> en EAGLE?',
-          imagen: require('@/assets/actividad/imagen1.png'),
+          texto:
+            'Una agencia necesita conocer todas las líneas de negocio y el posicionamiento de una compañía. ¿Qué enfoque corresponde?',
+          imagen: require('@/assets/actividad/imagen3.png'),
           barajarRespuestas: true,
           opciones: [
             {
               id: 'a',
-              texto: 'Para borrar conexiones.',
-              esCorrecta: false,
+              texto: 'Diagnóstico integral del *brief* de primer contacto.',
+              esCorrecta: true,
             },
             {
               id: 'b',
-              texto:
-                'Para cambiar de ventana entre <em>Schematic</em> y <em>Board</em>.',
+              texto: 'Selección exclusiva de tipografías.',
               esCorrecta: false,
             },
             {
               id: 'c',
-              texto: 'Para agregar nuevas capas.',
+              texto: 'Programación de una publicación aislada.',
               esCorrecta: false,
             },
             {
               id: 'd',
-              texto: 'Para resaltar conexiones de pines.',
-              esCorrecta: true,
+              texto: 'Cálculo del alcance de un anuncio.',
+              esCorrecta: false,
             },
           ],
-          mensaje_correcto: '¡Muy bien! Ha acertado la respuesta.',
-          mensaje_incorrecto: 'Lo sentimos, su respuesta no es la correcta.',
+          mensaje_correcto:
+            'Se evidencia una adecuada comprensión de la estructura del *brief* y la segmentación del mercado.',
+          mensaje_incorrecto:
+            'Se recomienda revisar los tipos de *brief* y el proceso de segmentación para fortalecer la comprensión del componente.',
         },
         {
           id: 4,
           texto:
-            '¿Qué botón se utiliza para cambiar entre las ventanas <em>Schematic</em> y <em>Board</em>?',
+            '¿Qué elemento del *brief* de primer contacto registra la fortaleza principal o propuesta de valor de una empresa?',
+          imagen: require('@/assets/actividad/imagen4.png'),
+          barajarRespuestas: true,
+          opciones: [
+            { id: 'a', texto: 'Contacto.', esCorrecta: false },
+            {
+              id: 'b',
+              texto: 'Antecedentes publicitarios.',
+              esCorrecta: false,
+            },
+            { id: 'c', texto: 'Portafolio.', esCorrecta: false },
+            {
+              id: 'd',
+              texto: 'Diferenciación de la empresa.',
+              esCorrecta: true,
+            },
+          ],
+          mensaje_correcto:
+            'Se evidencia una adecuada comprensión de la estructura del *brief* y la segmentación del mercado.',
+          mensaje_incorrecto:
+            'Se recomienda revisar los tipos de *brief* y el proceso de segmentación para fortalecer la comprensión del componente.',
+        },
+        {
+          id: 5,
+          texto:
+            'Una marca entrega ejemplos de campañas y avisos difundidos en redes sociales. ¿En qué apartado del *brief* se registran?',
+          imagen: require('@/assets/actividad/imagen5.png'),
+          barajarRespuestas: true,
+          opciones: [
+            { id: 'a', texto: 'Resultados esperados.', esCorrecta: false },
+            { id: 'b', texto: 'Antecedentes publicitarios.', esCorrecta: true },
+            { id: 'c', texto: 'Políticas de la empresa.', esCorrecta: false },
+            { id: 'd', texto: 'Objetivo de medios.', esCorrecta: false },
+          ],
+          mensaje_correcto:
+            'Se evidencia una adecuada comprensión de la estructura del *brief* y la segmentación del mercado.',
+          mensaje_incorrecto:
+            'Se recomienda revisar los tipos de *brief* y el proceso de segmentación para fortalecer la comprensión del componente.',
+        },
+        {
+          id: 6,
+          texto:
+            'Una empresa busca promocionar un producto específico para alcanzar un resultado concreto. ¿Qué *brief* debe desarrollar?',
+          imagen: require('@/assets/actividad/imagen6.png'),
+          barajarRespuestas: true,
+          opciones: [
+            {
+              id: 'a',
+              texto: '*Brief* de primer contacto general.',
+              esCorrecta: false,
+            },
+            { id: 'b', texto: 'Inventario de proveedores.', esCorrecta: false },
+            { id: 'c', texto: '*Brief* de campaña táctica.', esCorrecta: true },
+            { id: 'd', texto: 'Ficha de nómina.', esCorrecta: false },
+          ],
+          mensaje_correcto:
+            'Se evidencia una adecuada comprensión de la estructura del *brief* y la segmentación del mercado.',
+          mensaje_incorrecto:
+            'Se recomienda revisar los tipos de *brief* y el proceso de segmentación para fortalecer la comprensión del componente.',
+        },
+        {
+          id: 7,
+          texto:
+            'Las ventas de una marca disminuyen tras la entrada de un competidor. ¿Dónde se documenta esta situación en el *brief* táctico?',
+          imagen: require('@/assets/actividad/imagen7.png'),
+          barajarRespuestas: true,
+          opciones: [
+            {
+              id: 'a',
+              texto: 'Antecedentes de la necesidad de la marca.',
+              esCorrecta: true,
+            },
+            { id: 'b', texto: 'Guías de ejecución.', esCorrecta: false },
+            {
+              id: 'c',
+              texto: 'Identificación del contacto.',
+              esCorrecta: false,
+            },
+            { id: 'd', texto: 'Legales de la campaña.', esCorrecta: false },
+          ],
+          mensaje_correcto:
+            'Se evidencia una adecuada comprensión de la estructura del *brief* y la segmentación del mercado.',
+          mensaje_incorrecto:
+            'Se recomienda revisar los tipos de *brief* y el proceso de segmentación para fortalecer la comprensión del componente.',
+        },
+        {
+          id: 8,
+          texto:
+            'En una campaña se espera que el público asocie una marca con confianza. ¿A qué tipo de objetivo corresponde?',
+          imagen: require('@/assets/actividad/imagen8.png'),
+          barajarRespuestas: true,
+          opciones: [
+            { id: 'a', texto: 'Objetivo de medios.', esCorrecta: false },
+            {
+              id: 'b',
+              texto: 'Objetivo de cobertura geográfica.',
+              esCorrecta: false,
+            },
+            { id: 'c', texto: 'Objetivo de producción.', esCorrecta: false },
+            { id: 'd', texto: 'Objetivo de comunicación.', esCorrecta: true },
+          ],
+          mensaje_correcto:
+            'Se evidencia una adecuada comprensión de la estructura del *brief* y la segmentación del mercado.',
+          mensaje_incorrecto:
+            'Se recomienda revisar los tipos de *brief* y el proceso de segmentación para fortalecer la comprensión del componente.',
+        },
+        {
+          id: 9,
+          texto:
+            '¿Qué objetivo establece cuántas personas del mercado meta se pretende alcanzar con una campaña?',
+          imagen: require('@/assets/actividad/imagen9.png'),
+          barajarRespuestas: true,
+          opciones: [
+            {
+              id: 'a',
+              texto: 'Objetivo de identidad corporativa.',
+              esCorrecta: false,
+            },
+            { id: 'b', texto: 'Objetivo de medios.', esCorrecta: true },
+            { id: 'c', texto: 'Objetivo de contratación.', esCorrecta: false },
+            { id: 'd', texto: 'Objetivo de empaque.', esCorrecta: false },
+          ],
+          mensaje_correcto:
+            'Se evidencia una adecuada comprensión de la estructura del *brief* y la segmentación del mercado.',
+          mensaje_incorrecto:
+            'Se recomienda revisar los tipos de *brief* y el proceso de segmentación para fortalecer la comprensión del componente.',
+        },
+        {
+          id: 10,
+          texto:
+            '¿Cuál información caracteriza al *target* comunicacional según el componente?',
+          imagen: require('@/assets/actividad/imagen10.png'),
+          barajarRespuestas: true,
+          opciones: [
+            {
+              id: 'a',
+              texto: 'Solo el municipio de venta.',
+              esCorrecta: false,
+            },
+            {
+              id: 'b',
+              texto: 'Únicamente la cantidad de piezas.',
+              esCorrecta: false,
+            },
+            {
+              id: 'c',
+              texto:
+                'Rasgos psicográficos y conductuales de un consumidor específico.',
+              esCorrecta: true,
+            },
+            {
+              id: 'd',
+              texto: 'Exclusivamente los costos de distribución.',
+              esCorrecta: false,
+            },
+          ],
+          mensaje_correcto:
+            'Se evidencia una adecuada comprensión de la estructura del *brief* y la segmentación del mercado.',
+          mensaje_incorrecto:
+            'Se recomienda revisar los tipos de *brief* y el proceso de segmentación para fortalecer la comprensión del componente.',
+        },
+        {
+          id: 11,
+          texto:
+            'Una campaña explica que un producto dura más y busca generar tranquilidad. ¿Qué distingue el beneficio emocional?',
           imagen: require('@/assets/actividad/imagen1.png'),
           barajarRespuestas: true,
           opciones: [
             {
               id: 'a',
-              texto: '<em>Text</em>',
-              esCorrecta: false,
+              texto: 'La sensación de tranquilidad que se espera provocar.',
+              esCorrecta: true,
             },
             {
               id: 'b',
-              texto: '<em>Layer</em>',
+              texto: 'La medida técnica de duración del producto.',
               esCorrecta: false,
             },
             {
               id: 'c',
-              texto: '<em>Board</em>',
-              esCorrecta: true,
-            },
-            {
-              id: 'd',
-              texto: '<em>Route</em>',
-              esCorrecta: false,
-            },
-          ],
-          mensaje_correcto: '¡Muy bien! Ha acertado la respuesta.',
-          mensaje_incorrecto: 'Lo sentimos, su respuesta no es la correcta.',
-        },
-        {
-          id: 5,
-          texto: '¿Qué permite hacer la herramienta <em>Route</em>?',
-          imagen: require('@/assets/actividad/imagen2.png'),
-          barajarRespuestas: true,
-          opciones: [
-            {
-              id: 'a',
-              texto:
-                'Enrutar manualmente las pistas que no se ajustaron automáticamente.',
-              esCorrecta: true,
-            },
-            {
-              id: 'b',
-              texto: 'Resaltar las conexiones de los pines.',
-              esCorrecta: false,
-            },
-            {
-              id: 'c',
-              texto: 'Crear una nueva capa en el diseño.',
+              texto: 'La lista de formatos publicitarios.',
               esCorrecta: false,
             },
             {
               id: 'd',
-              texto:
-                'Cambiar de ventana entre <em>Schematic</em> y <em>Board</em>.',
+              texto: 'El número estimado de impresiones.',
               esCorrecta: false,
             },
           ],
-          mensaje_correcto: '¡Muy bien! Ha acertado la respuesta.',
-          mensaje_incorrecto: 'Lo sentimos, su respuesta no es la correcta.',
-        },
-        {
-          id: 6,
-          texto:
-            '¿Qué función tiene la herramienta <em>Auto</em> en la ventana <em>Board</em>?',
-          imagen: require('@/assets/actividad/imagen2.png'),
-          barajarRespuestas: true,
-          opciones: [
-            {
-              id: 'a',
-              texto: 'Borrar componentes.',
-              esCorrecta: false,
-            },
-            {
-              id: 'b',
-              texto: 'Ajustar automáticamente las pistas en cada componente.',
-              esCorrecta: true,
-            },
-            {
-              id: 'c',
-              texto: 'Crear nuevas conexiones de pines.',
-              esCorrecta: false,
-            },
-            {
-              id: 'd',
-              texto: 'Seleccionar y editar capas.',
-              esCorrecta: false,
-            },
-          ],
-          mensaje_correcto: '¡Muy bien! Ha acertado la respuesta.',
-          mensaje_incorrecto: 'Lo sentimos, su respuesta no es la correcta.',
-        },
-        {
-          id: 7,
-          texto:
-            '¿Cuál es una recomendación al ubicar los componentes en la ventana <em>Board</em>?',
-          imagen: require('@/assets/actividad/imagen2.png'),
-          barajarRespuestas: true,
-          opciones: [
-            {
-              id: 'a',
-              texto: 'Colocar los componentes en un solo bloque.',
-              esCorrecta: false,
-            },
-            {
-              id: 'b',
-              texto: 'Agrupar los componentes en bloques funcionales.',
-              esCorrecta: true,
-            },
-            {
-              id: 'c',
-              texto: 'Alinear todos los terminales a la derecha.',
-              esCorrecta: false,
-            },
-            {
-              id: 'd',
-              texto: 'Colocar los terminales lo más alejados posible.',
-              esCorrecta: false,
-            },
-          ],
-          mensaje_correcto: '¡Muy bien! Ha acertado la respuesta.',
-          mensaje_incorrecto: 'Lo sentimos, su respuesta no es la correcta.',
-        },
-        {
-          id: 8,
-          texto:
-            '¿Cuál de las siguientes capas se utiliza para añadir texto en el diseño?',
-          imagen: require('@/assets/actividad/imagen2.png'),
-          barajarRespuestas: true,
-          opciones: [
-            {
-              id: 'a',
-              texto: 'tPlace',
-              esCorrecta: true,
-            },
-            {
-              id: 'b',
-              texto: 'bNames',
-              esCorrecta: false,
-            },
-            {
-              id: 'c',
-              texto: 'tStop',
-              esCorrecta: false,
-            },
-            {
-              id: 'd',
-              texto: 'bValues',
-              esCorrecta: false,
-            },
-          ],
-          mensaje_correcto: '¡Muy bien! Ha acertado la respuesta.',
-          mensaje_incorrecto: 'Lo sentimos, su respuesta no es la correcta.',
-        },
-        {
-          id: 9,
-          texto:
-            'La herramienta <em>Text</em> en la ventana <em>Board</em> solo permite cambiar el color de las capas.',
-          imagen: require('@/assets/actividad/imagen3.png'),
-          barajarRespuestas: true,
-          opciones: [
-            {
-              id: 'a',
-              texto: 'Verdadero',
-              esCorrecta: false,
-            },
-            {
-              id: 'b',
-              texto: 'Falso',
-              esCorrecta: true,
-            },
-          ],
-          mensaje_correcto: '¡Muy bien! Ha acertado la respuesta.',
-          mensaje_incorrecto: 'Lo sentimos, su respuesta no es la correcta.',
-        },
-        {
-          id: 10,
-          texto:
-            'La herramienta <em>Layer</em> permite seleccionar y editar capas para definir márgenes, pistas y componentes.',
-          imagen: require('@/assets/actividad/imagen3.png'),
-          barajarRespuestas: true,
-          opciones: [
-            {
-              id: 'a',
-              texto: 'Verdadero',
-              esCorrecta: true,
-            },
-            {
-              id: 'b',
-              texto: 'Falso',
-              esCorrecta: false,
-            },
-          ],
-          mensaje_correcto: '¡Muy bien! Ha acertado la respuesta.',
-          mensaje_incorrecto: 'Lo sentimos, su respuesta no es la correcta.',
-        },
-        {
-          id: 11,
-          texto:
-            'El botón "<em>BOARD</em>" en EAGLE solo sirve para borrar componentes en el diseño.',
-          imagen: require('@/assets/actividad/imagen3.png'),
-          barajarRespuestas: true,
-          opciones: [
-            {
-              id: 'a',
-              texto: 'Verdadero',
-              esCorrecta: false,
-            },
-            {
-              id: 'b',
-              texto: 'Falso',
-              esCorrecta: true,
-            },
-          ],
-          mensaje_correcto: '¡Muy bien! Ha acertado la respuesta.',
-          mensaje_incorrecto: 'Lo sentimos, su respuesta no es la correcta.',
+          mensaje_correcto:
+            'Se evidencia una adecuada comprensión de la estructura del *brief* y la segmentación del mercado.',
+          mensaje_incorrecto:
+            'Se recomienda revisar los tipos de *brief* y el proceso de segmentación para fortalecer la comprensión del componente.',
         },
         {
           id: 12,
           texto:
-            'La herramienta <em>Show</em> permite resaltar conexiones para facilitar la identificación de redes.',
-          imagen: require('@/assets/actividad/imagen3.png'),
+            '¿Qué elemento del mensaje justifica por qué el consumidor debería creer en la superioridad del producto?',
+          imagen: require('@/assets/actividad/imagen2.png'),
           barajarRespuestas: true,
           opciones: [
+            { id: 'a', texto: 'Cronograma de trabajo.', esCorrecta: false },
+            { id: 'b', texto: 'Grupo objetivo.', esCorrecta: false },
+            { id: 'c', texto: 'Guía de ejecución.', esCorrecta: false },
             {
-              id: 'a',
-              texto: 'Verdadero',
+              id: 'd',
+              texto: '*Reason to believe* o *reason why*.',
               esCorrecta: true,
             },
-            {
-              id: 'b',
-              texto: 'Falso',
-              esCorrecta: false,
-            },
           ],
-          mensaje_correcto: '¡Muy bien! Ha acertado la respuesta.',
-          mensaje_incorrecto: 'Lo sentimos, su respuesta no es la correcta.',
+          mensaje_correcto:
+            'Se evidencia una adecuada comprensión de la estructura del *brief* y la segmentación del mercado.',
+          mensaje_incorrecto:
+            'Se recomienda revisar los tipos de *brief* y el proceso de segmentación para fortalecer la comprensión del componente.',
         },
         {
           id: 13,
           texto:
-            'La función <em>Auto</em> se utiliza para enrutado automático en la ventana <em>Board</em>.',
-          imagen: require('@/assets/actividad/imagen4.png'),
+            'Antes de producir los anuncios, el equipo define tamaños, colores y tipografías. ¿Qué apartado del *brief* utiliza?',
+          imagen: require('@/assets/actividad/imagen3.png'),
           barajarRespuestas: true,
           opciones: [
+            { id: 'a', texto: 'Mercado potencial.', esCorrecta: false },
+            { id: 'b', texto: 'Guías de ejecución.', esCorrecta: true },
             {
-              id: 'a',
-              texto: 'Verdadero',
-              esCorrecta: true,
-            },
-            {
-              id: 'b',
-              texto: 'Falso',
+              id: 'c',
+              texto: 'Residual de la comunicación.',
               esCorrecta: false,
             },
+            { id: 'd', texto: 'Nivel de ingresos.', esCorrecta: false },
           ],
-          mensaje_correcto: '¡Muy bien! Ha acertado la respuesta.',
-          mensaje_incorrecto: 'Lo sentimos, su respuesta no es la correcta.',
+          mensaje_correcto:
+            'Se evidencia una adecuada comprensión de la estructura del *brief* y la segmentación del mercado.',
+          mensaje_incorrecto:
+            'Se recomienda revisar los tipos de *brief* y el proceso de segmentación para fortalecer la comprensión del componente.',
         },
         {
           id: 14,
           texto:
-            'La herramienta <em>Route</em> en la ventana <em>Board</em> ajusta automáticamente todas las pistas del diseño.',
+            'Una empresa vende máquinas a fabricantes de artículos de cuero. ¿Qué mercado debe segmentar principalmente?',
           imagen: require('@/assets/actividad/imagen4.png'),
           barajarRespuestas: true,
           opciones: [
             {
               id: 'a',
-              texto: 'Verdadero',
+              texto: 'Mercado de compradores finales domésticos.',
               esCorrecta: false,
             },
             {
               id: 'b',
-              texto: 'Falso',
-              esCorrecta: true,
+              texto: 'Mercado de ocio y recreación.',
+              esCorrecta: false,
+            },
+            { id: 'c', texto: 'Mercado industrial B2B.', esCorrecta: true },
+            {
+              id: 'd',
+              texto: 'Mercado de consumo infantil.',
+              esCorrecta: false,
             },
           ],
-          mensaje_correcto: '¡Muy bien! Ha acertado la respuesta.',
-          mensaje_incorrecto: 'Lo sentimos, su respuesta no es la correcta.',
+          mensaje_correcto:
+            'Se evidencia una adecuada comprensión de la estructura del *brief* y la segmentación del mercado.',
+          mensaje_incorrecto:
+            'Se recomienda revisar los tipos de *brief* y el proceso de segmentación para fortalecer la comprensión del componente.',
         },
         {
           id: 15,
           texto:
-            'Es recomendable organizar los componentes en bloques funcionales como transformación y filtrado en la ventana <em>Board</em>.',
-          imagen: require('@/assets/actividad/imagen4.png'),
+            'En la segmentación industrial, ¿para qué se selecciona inicialmente el universo?',
+          imagen: require('@/assets/actividad/imagen5.png'),
           barajarRespuestas: true,
           opciones: [
             {
               id: 'a',
-              texto: 'Verdadero',
+              texto: 'Para delimitar la cobertura geográfica alcanzable.',
               esCorrecta: true,
             },
             {
               id: 'b',
-              texto: 'Falso',
+              texto: 'Para definir el mensaje emocional final.',
+              esCorrecta: false,
+            },
+            {
+              id: 'c',
+              texto: 'Para seleccionar el color del logotipo.',
+              esCorrecta: false,
+            },
+            {
+              id: 'd',
+              texto: 'Para determinar las tipografías del anuncio.',
               esCorrecta: false,
             },
           ],
-          mensaje_correcto: '¡Muy bien! Ha acertado la respuesta.',
-          mensaje_incorrecto: 'Lo sentimos, su respuesta no es la correcta.',
+          mensaje_correcto:
+            'Se evidencia una adecuada comprensión de la estructura del *brief* y la segmentación del mercado.',
+          mensaje_incorrecto:
+            'Se recomienda revisar los tipos de *brief* y el proceso de segmentación para fortalecer la comprensión del componente.',
+        },
+        {
+          id: 16,
+          texto:
+            '¿Qué caracteriza al mercado potencial de consumidores en el componente?',
+          imagen: require('@/assets/actividad/imagen6.png'),
+          barajarRespuestas: true,
+          opciones: [
+            {
+              id: 'a',
+              texto: 'Solo incluye clientes que ya compraron.',
+              esCorrecta: false,
+            },
+            {
+              id: 'b',
+              texto: 'Se limita a un perfil psicográfico individual.',
+              esCorrecta: false,
+            },
+            {
+              id: 'c',
+              texto: 'Excluye posibles compradores sin compras previas.',
+              esCorrecta: false,
+            },
+            {
+              id: 'd',
+              texto:
+                'Reúne posibles consumidores mediante rangos demográficos amplios.',
+              esCorrecta: true,
+            },
+          ],
+          mensaje_correcto:
+            'Se evidencia una adecuada comprensión de la estructura del *brief* y la segmentación del mercado.',
+          mensaje_incorrecto:
+            'Se recomienda revisar los tipos de *brief* y el proceso de segmentación para fortalecer la comprensión del componente.',
+        },
+        {
+          id: 17,
+          texto:
+            '¿Qué variable permite ajustar lenguaje y temas de los anuncios al caracterizar el mercado real?',
+          imagen: require('@/assets/actividad/imagen7.png'),
+          barajarRespuestas: true,
+          opciones: [
+            {
+              id: 'a',
+              texto: 'Fecha de entrega de la campaña.',
+              esCorrecta: false,
+            },
+            { id: 'b', texto: 'Nivel educativo.', esCorrecta: true },
+            {
+              id: 'c',
+              texto: 'Cantidad de archivos gráficos.',
+              esCorrecta: false,
+            },
+            { id: 'd', texto: 'Nombre de la agencia.', esCorrecta: false },
+          ],
+          mensaje_correcto:
+            'Se evidencia una adecuada comprensión de la estructura del *brief* y la segmentación del mercado.',
+          mensaje_incorrecto:
+            'Se recomienda revisar los tipos de *brief* y el proceso de segmentación para fortalecer la comprensión del componente.',
+        },
+        {
+          id: 18,
+          texto:
+            'Una marca segmenta por tradiciones, costumbres y valores compartidos. ¿Qué variable psicográfica está analizando?',
+          imagen: require('@/assets/actividad/imagen8.png'),
+          barajarRespuestas: true,
+          opciones: [
+            { id: 'a', texto: 'Edad.', esCorrecta: false },
+            { id: 'b', texto: 'Cobertura logística.', esCorrecta: false },
+            { id: 'c', texto: 'Cultura.', esCorrecta: true },
+            { id: 'd', texto: 'Nivel de ingresos.', esCorrecta: false },
+          ],
+          mensaje_correcto:
+            'Se evidencia una adecuada comprensión de la estructura del *brief* y la segmentación del mercado.',
+          mensaje_incorrecto:
+            'Se recomienda revisar los tipos de *brief* y el proceso de segmentación para fortalecer la comprensión del componente.',
+        },
+        {
+          id: 19,
+          texto:
+            'En el análisis de los cuatro «quién», una madre paga un juguete que usará su hijo. ¿Qué identifica «quién consume»?',
+          imagen: require('@/assets/actividad/imagen9.png'),
+          barajarRespuestas: true,
+          opciones: [
+            {
+              id: 'a',
+              texto: 'Al hijo que utiliza el juguete.',
+              esCorrecta: true,
+            },
+            {
+              id: 'b',
+              texto: 'A la madre que entrega el dinero.',
+              esCorrecta: false,
+            },
+            {
+              id: 'c',
+              texto: 'Al vendedor del establecimiento.',
+              esCorrecta: false,
+            },
+            {
+              id: 'd',
+              texto: 'A la agencia que diseña la campaña.',
+              esCorrecta: false,
+            },
+          ],
+          mensaje_correcto:
+            'Se evidencia una adecuada comprensión de la estructura del *brief* y la segmentación del mercado.',
+          mensaje_incorrecto:
+            'Se recomienda revisar los tipos de *brief* y el proceso de segmentación para fortalecer la comprensión del componente.',
+        },
+        {
+          id: 20,
+          texto:
+            'Una empresa identifica si sus clientes pagan en efectivo, tarjeta o cuotas. ¿Qué variable del esquema QC2D examina?',
+          imagen: require('@/assets/actividad/imagen10.png'),
+          barajarRespuestas: true,
+          opciones: [
+            { id: 'a', texto: 'Dónde compra.', esCorrecta: false },
+            { id: 'b', texto: 'Cuando compra.', esCorrecta: false },
+            { id: 'c', texto: 'Qué compra.', esCorrecta: false },
+            { id: 'd', texto: 'Cómo compra.', esCorrecta: true },
+          ],
+          mensaje_correcto:
+            'Se evidencia una adecuada comprensión de la estructura del *brief* y la segmentación del mercado.',
+          mensaje_incorrecto:
+            'Se recomienda revisar los tipos de *brief* y el proceso de segmentación para fortalecer la comprensión del componente.',
         },
       ],
-      mensaje_final_aprobado: '¡Excelente! Ha superado la actividad.',
+      mensaje_final_aprobado:
+        'Ha alcanzado al menos el 70 % de respuestas correctas. Demuestra comprensión de la estructura del brief y la segmentación de mercados.',
       mensaje_final_reprobado:
-        'Le recomendamos volver a revisar el componente formativo e intentar nuevamente la actividad didáctica.',
+        'Aún no ha alcanzado el 70 % de respuestas correctas. Revise los contenidos del componente y realice nuevamente el cuestionario.',
     },
   }),
 }
