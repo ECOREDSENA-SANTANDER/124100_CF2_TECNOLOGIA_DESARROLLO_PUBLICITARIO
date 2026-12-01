@@ -80,11 +80,6 @@ export default {
         titulo: 'Glosario',
       },
       {
-        nombreRuta: 'complementario',
-        icono: 'far fa-folder-open',
-        titulo: 'Material complementario',
-      },
-      {
         icono: 'fas fa-book',
         titulo: 'Referencias bibliográficas',
         nombreRuta: 'referencias',
@@ -193,39 +188,18 @@ export default {
         'División que se hace del mercado, para formar grupos específicos con características demográficas y psicográficas similares.',
     },
   ],
-  complementario: [
-    {
-      tema: '1. El <i>brief</i>.',
-      referencia: 'SCRIBD. Modelo <i>brief</i> de primer contacto.',
-      tipo: 'Documento  ',
-      link:
-        'https://es.scribd.com/document/655566910/Modelo-brief-de-primer-contacto ',
-    },
-    {
-      tema: '1. El <i>brief</i>.',
-      referencia: '<i>Brief</i> campaña táctica. ',
-      tipo: 'Documento PDF  ',
-      link: 'https://es.scribd.com/document/511165411/Brief-campan-a-ta-ctica ',
-    },
-    {
-      tema: '2.1. Concepto de mercado. ',
-      referencia:
-        'Robin, C. F., & Torres, C. A. (2001). Segmentación de mercados: buscando la correlación entre variables sicológicas y demográficas. Revista colombiana de Marketing, 2(2). PDF',
-      tipo: 'Documento PDF',
-      link: 'https://www.redalyc.org/pdf/109/10900204.pdf',
-    },
-  ],
   creditos: [
     {
       titulo: 'ECOSISTEMA DE RECURSOS EDUCATIVOS DIGITALES',
       autores: [
         {
-          nombre: 'Milady Tatiana Villamil Castellanos ',
-          cargo: 'Responsable del ecosistema',
-          centro: 'Dirección General',
+          nombre: 'Claudia Johanna Gómez Pérez',
+          cargo:
+            'Profesional G06. Responsable Ecosistema Virtual de Recursos Educativos Digitales',
+          centro: 'Centro Agroturístico - Regional Santander',
         },
         {
-          nombre: 'Claudia Johanna Gómez Pérez',
+          nombre: 'Edison Eduardo Mantilla Cuadros',
           cargo: 'Responsable de línea de producción',
           centro: 'Centro Agroturístico - Regional Santander',
         },
@@ -238,33 +212,28 @@ export default {
           nombre: 'Manuel Augusto Arias López ',
           cargo: 'Instructor – experto temático',
           centro: 'Centro de Comercio y Servicios – Regional Quindío ',
-          fecha: 'Mayo de 2020',
         },
         {
           nombre: 'Andrés Felipe Velandia Espitia ',
           cargo: 'Diseñador instruccional',
           centro: 'Centro de Diseño y Metrología – Regional Distrito Capital ',
-          fecha: 'Mayo de 2020',
         },
         {
           nombre: 'Julieth Paola Vital López ',
           cargo: 'Evaluadora instruccional ',
           centro:
             'Centro para la Industria y la Comunicación Gráfica – Regional Distrito Capital ',
-          fecha: 'Mayo de 2020',
         },
         {
           nombre: 'Rafael Neftalí Lizcano Reyes ',
           cargo: 'Asesor pedagógico ',
           centro:
             'Centro Industrial del Diseño y la Manufactura – Regional Santander',
-          fecha: 'Mayo de 2020',
         },
         {
           nombre: 'Sandra Paola Morales Páez',
           cargo: 'Evaluadora instruccional',
           centro: 'Centro Agroturístico - Regional Santander',
-          fecha: 'Mayo,2024',
         },
       ],
     },
@@ -277,18 +246,13 @@ export default {
           centro: 'Centro Agroturístico - Regional Santander',
         },
         {
-          nombre: 'Leonardo Castellanos Rodriguez',
-          cargo: 'Desarrollador <i>full stack</i>',
+          nombre: 'Lizeth Karina Manchego Suarez',
+          cargo: 'Desarrolladora <em>full stack</em>',
           centro: 'Centro Agroturístico - Regional Santander',
         },
         {
           nombre: 'Maria Alejandra Vera Briceño',
           cargo: 'Animadora y productora multimedia',
-          centro: 'Centro Agroturístico - Regional Santander',
-        },
-        {
-          nombre: 'Lucenith Pinilla Moreno',
-          cargo: 'Desarrollador <i>full stack</i> junior',
           centro: 'Centro Agroturístico - Regional Santander',
         },
       ],

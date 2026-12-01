@@ -127,3 +127,93 @@
     background-color: #AEE6E6
 .bloque-texto-f.color-secundario:before 
     background-color: #AEE6E6
+
+
+$color-aqua: #aef4ef;
+$color-texto: #10253a;
+$color-autor: #0d233a;
+
+.cita-mercado-box 
+  max-width: 1120px;
+  margin-left: auto;
+  margin-right: auto;
+
+  .cita-row 
+    display: flex;
+    align-items: center;
+    position: relative;
+  
+
+  .cita-fondo-aqua 
+    background-color: $color-aqua;
+    color: $color-texto;
+    flex: 1 1 auto;
+    padding: 26px 145px 26px 36px;
+    position: relative;
+    z-index: 1;
+
+    p 
+      font-size: 0.95rem;
+      line-height: 1.5;
+      color: $color-texto;
+    
+
+    .cita-autor 
+      font-size: 0.95rem;
+      color: $color-autor;
+      text-align: right;
+      margin-top: 8px;
+    
+  
+
+  .cita-libro-wrap 
+    flex: 0 0 auto;
+    margin-left: -135px;
+    margin-top: -28px;
+    margin-bottom: -28px;
+    position: relative;
+    z-index: 2;
+
+    .cita-libro-img 
+      width: 310px;
+      max-width: 100%;
+      height: auto;
+      display: block;
+    
+  
+
+  @media (max-width: 991.98px) 
+    .cita-fondo-aqua 
+      padding: 24px 110px 24px 28px;
+    
+
+    .cita-libro-wrap 
+      margin-left: -105px;
+
+      .cita-libro-img 
+        width: 240px;
+      
+    
+  
+
+  @media (max-width: 767.98px) 
+    .cita-row 
+      flex-direction: column;
+    
+
+    .cita-fondo-aqua 
+      width: 100%;
+      padding: 24px;
+    
+
+    .cita-libro-wrap 
+      margin-left: 0;
+      margin-top: 16px;
+      margin-bottom: 0;
+
+      .cita-libro-img 
+        width: 220px;
+      
+    
+  
+

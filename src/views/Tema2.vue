@@ -9,7 +9,7 @@
 
       .row.justify-content-center.align-items-center.mb-5(data-aos="fade-left")
         .col-lg-4.col-8.col-sm-6
-          img(src="@/assets/curso/temas/tema2/img01.png", alt="")
+          img(src="@/assets/curso/temas/tema2/img01.png")
           .py-2
         .col-lg-8 
           p De acuerdo con el concepto más básico, el segmentar se refiere a “Cortar o partir algo en segmentos” (RAE, 2020). En el caso del #[em marketing], consiste en dividir un mercado en varios grupos de individuos con características similares. La segmentación, es una herramienta que permite a los estrategas del mercadeo y la comunicación, conocer en detalle a grupos objetivo de individuos que presentan atributos particulares para el consumo de productos o el acceso a servicios específicos. 
@@ -29,17 +29,14 @@
       #t_2_1.titulo-segundo.color-acento-contenido
         h2 2.1 Concepto de mercado
       
-      .row.justify-content-center.align-items-center.mb-5(data-aos="fade-left")
-        .col-lg-8
-          .bloque-texto-b.color-secundario.p-4
-            .bloque-texto-b__texto
-        
-              p De acuerdo con Patricio Bonta y Mario Farber (2002), en su libro “199 Preguntas Sobre #[em Marketing] y Publicidad”, el mercado es:<br><br>
-              p Donde confluyen la oferta y la demanda. En un sentido menos amplio, el mercado es el conjunto de todos los compradores reales y potenciales de un producto. Por ejemplo: el mercado de los autos está formado no solamente por aquellos que poseen un automóvil, sino también por quienes estarían dispuestos a comprarlo y disponen de los medios para pagar su precio. (pág. 19)<br><br>
-              h5 - Patricio Bonta y Mario Farber (2002)
-            
-        .col-lg-4.col-8.col-sm-6
-          img(src="@/assets/curso/temas/tema2/img02.png", alt="")
+      .cita-mercado-box.my-5
+        .cita-row
+          .cita-fondo-aqua
+            p.mb-3 De acuerdo con Patricio Bonta y Mario Farber (2002), en su libro “199 preguntas sobre #[em marketing] y publicidad”, el mercado es:
+            p.mb-4 Donde confluyen la oferta y la demanda. En un sentido menos amplio, el mercado es el conjunto de todos los compradores reales y potenciales de un producto. Por ejemplo: el mercado de los autos está formado no solamente por aquellos que poseen un automóvil, sino también por quienes estarían dispuestos a comprarlo y disponen de los medios para pagar su precio. (pág. 19)
+            .cita-autor.fw-bold - Patricio Bonta y Mario Farber (2002)
+          .cita-libro-wrap.d-none.d-lg-block
+            img.cita-libro-img(src="@/assets/curso/temas/tema2/img02.png")
       .py-3 
         .row.justify-content-center.align-items-center.mb-5(data-aos="fade-left")
           .col-lg-12
@@ -47,11 +44,11 @@
               .bloque-texto-f__comillas
            
            
-              p.text-regular.bloque-texto-f__texto Por su parte, Philip Kotler, Gary Armstrong, Dionisio Cámara e Ignacio Cruz (2012), en su libro “#[em Marketing]”, indican que el mercado es un “Conjunto de compradores reales y potenciales de un producto. Estos compradores comparten una necesidad o un deseo particular que puede satisfacerse mediante una relación de intercambio”. (pág.10)
+              p.text-regular.bloque-texto-f__texto Por su parte, Philip Kotler, Gary Armstrong, Dionisio Cámara e Ignacio Cruz (2012), en su libro “#[em Marketing]”, indican que el mercado es un “conjunto de compradores reales y potenciales de un producto. Estos compradores comparten una necesidad o un deseo particular que puede satisfacerse mediante una relación de intercambio”. (pág.10)
               h5.text-regular.bloque-texto-f__texto #[b - Philip Kotler, Gary Armstrong, Dionisio Cámara e Ignacio Cruz  (2012)]
         .row.justify-content-center.align-items-center.mb-5
           .col-lg-5.col-8.col-sm-6.py-2
-            img(src="@/assets/curso/temas/tema2/img03.png", alt="")
+            img(src="@/assets/curso/temas/tema2/img03.png")
           .col-lg-7
             p En un sentido más amplio de la palabra mercado y desde el punto de vista de la empresa, se podría decir que es el conjunto de todas las variables que interfieren en el desarrollo comercial de los productos y servicios; teniendo en cuenta que confluyen todos los actores del proceso de mercadeo y los factores que obligan a las empresas a desarrollar diferentes estrategias para permanecer en él y ser competitivas.
 
@@ -69,7 +66,7 @@
 
       .row.justify-content-center.align-items-center.mb-5
         .col-lg-3.col-8.col-sm-6.py-2
-          img(src="@/assets/curso/temas/tema2/img04.png", alt="")
+          img(src="@/assets/curso/temas/tema2/img04.png")
         .col-lg-9
           p Muchas empresas tienen dentro de su portafolio productos o servicios, los cuales tienen como mercado objetivo otras empresas y su método de negociación incluye el B2B (#[em Business to Business]) o negocio a negocio. Por ejemplo, para un fabricante de máquinas de coser cuero, su mercado objetivo son fábricas de artículos de este material y no enfoca sus estrategias en el de consumidores.
           .row.justify-content-start.mb-4(data-aos="zoom-in-left")
@@ -85,7 +82,7 @@
           h4 Selección del universo
           p Uno de los tipos de segmentación más importantes es la geográfica. Este primer paso, permite delimitar el área de cobertura que tendrá el producto o servicio desde el punto de vista geográfico. El universo, es toda la zona donde hacen presencia los clientes y la empresa está en capacidad de llegar allí; por ejemplo, si una compañía vende harina industrial y sus clientes son fabricantes de alimentos, estos pueden estar en todo el país y hacer entregas del producto por un servicio de courier. En ese caso, el universo es Colombia, sin importar que su fabricación y distribución esté en el Valle del Cauca.
         .col-lg-4.col-8.col-sm-6
-          img(src="@/assets/curso/temas/tema2/img05.png", alt="")
+          img(src="@/assets/curso/temas/tema2/img05.png")
       .row
         .col-lg-10
           h4 Caracterización del mercado
@@ -93,13 +90,13 @@
       
       .row.justify-content-center.align-items-center.mb-5(data-aos="fade-left")
         .col-lg-1.col-4.col-sm-3
-          img(src="@/assets/curso/temas/tema2/ico3.svg", alt="")
+          img(src="@/assets/curso/temas/tema2/ico3.svg")
         .col-lg-11
           h5 Ubicación geográfica
           p Si bien, ya se precisó el universo del segmento del mercado, es importante definir en qué áreas de esa zona están ubicados los clientes. Por ejemplo, si el universo es Colombia, en este caso se puede detallar como ubicación geográfica, las capitales de los departamentos.
 
         .col-lg-1.col-4.col-sm-3
-          img(src="@/assets/curso/temas/tema2/ico4.svg", alt="")
+          img(src="@/assets/curso/temas/tema2/ico4.svg")
         .col-lg-11
           h5 Tamaño de la empresa
           p De acuerdo con el Ministerio de Comercio, Industria y Turismo, en Colombia existen cuatro tamaños de empresas, definidos por su actividad económica y por los ingresos que generan: 
@@ -315,7 +312,7 @@
             p Variables para la caracterización del mercado real.
             p La caracterización de este segmento se hace aplicando las variables demográficas, esto permite que su identificación sea más objetiva gracias a que las variables a utilizar son medibles y pueden generar datos estadísticos muy útiles para el diseño de estrategias:
           .col-lg-3.col-8.col-sm-6
-            img(src='@/assets/curso/temas/tema2/img07.png', alt='')
+            img(src='@/assets/curso/temas/tema2/img07.png')
 
 
       .row.justify-content-center.align-items-center.mb-5(data-aos="fade-left")
@@ -418,7 +415,7 @@
             .row
               .col-md-2.col-7
                   figure
-                    img(src='@/assets/curso/temas/tema2/img08.png', alt='')
+                    img(src='@/assets/curso/temas/tema2/img08.png')
               .col-md-9.mb-4.mb-md-0
                 h4 Pensamiento introvertido
                 p Les interesa más las ideas que los hechos, estar en su realidad interior antes que en las demás personas. Es decir, están mucho más enfocadas en sus propios pensamientos que en lo que ocurre en el mundo exterior. 
@@ -430,12 +427,12 @@
                 p Al ser de tipo introvertidas, son poco habladoras, pero a la vez pueden ser simpáticas o empáticas y pueden tener cierta facilidad para crear vínculos afectivos con un círculo pequeño, aunque no demostrarán su apego.
               .col-md-2.col-7
                 figure
-                  img(src='@/assets/curso/temas/tema2/img09.png', alt='')
+                  img(src='@/assets/curso/temas/tema2/img09.png')
           
             .row
               .col-md-2.col-7
                   figure
-                    img(src='@/assets/curso/temas/tema2/img10.png', alt='')
+                    img(src='@/assets/curso/temas/tema2/img10.png')
               .col-md-9.mb-4.mb-md-0
                 h4 Sensación - introvertido
                 p Quienes tienen esta personalidad, están enfocados a los fenómenos subjetivos más que a los objetivos que ocurren a su alrededor, como el resto de las personalidades introvertidas.
@@ -448,13 +445,13 @@
                 p Son muy soñadores y fantasean bastante acerca del futuro, al punto de dejar casi de lado el presente. Se pueden reconocer por su carácter soñador.
               .col-md-2.col-7
                 figure
-                  img(src='@/assets/curso/temas/tema2/img11.png', alt='')
+                  img(src='@/assets/curso/temas/tema2/img11.png')
 
 
             .row
               .col-md-2.col-7
                   figure
-                    img(src='@/assets/curso/temas/tema2/img12.png', alt='')
+                    img(src='@/assets/curso/temas/tema2/img12.png')
               .col-md-9.mb-4.mb-md-0
                 h4 Pensamiento extrovertido
                 p Crean explicaciones del mundo y de lo que los rodea, a partir de lo que ven a su alrededor, creándose reglas casi inamovibles sobre la realidad. Estas personas no suelen cambiar muy fácilmente su forma de ver las cosas y, además, intentarán imponer su visión a los demás. También, les sucede a menudo que intentan reprimir sus emociones y sentimientos.             
@@ -465,12 +462,12 @@
                 p Son personas muy empáticas y tienen gran facilidad para conectarse con los demás, a la vez que disfrutan mucho de la compañía. Es un perfil muy bueno para las relaciones humanas, ya que cuentan con grandes habilidades sociales. En contrapartida, en general presentan baja inclinación a la reflexión y al pensamiento abstracto.
               .col-md-2.col-7
                 figure
-                  img(src='@/assets/curso/temas/tema2/img13.png', alt='')
+                  img(src='@/assets/curso/temas/tema2/img13.png')
 
             .row
               .col-md-2.col-7
                   figure
-                    img(src='@/assets/curso/temas/tema2/img14.png', alt='')
+                    img(src='@/assets/curso/temas/tema2/img14.png')
               .col-md-9.mb-4.mb-md-0
                 h4 Sensación - extrovertido
                 p En este tipo de personalidad, se mezclan la búsqueda de las sensaciones tangibles con la vivencia en el entorno y los demás. Las personas con este tipo de personalidad se sienten muy bien en interacción con otros y necesitan cambiar de estímulos de manera casi constante. 
@@ -483,7 +480,7 @@
 
               .col-md-2.col-7
                 figure
-                  img(src='@/assets/curso/temas/tema2/img15.png', alt='')
+                  img(src='@/assets/curso/temas/tema2/img15.png')
               .py-1
               hr
       .row.justify-content-center.align-items-center.mb-5(data-aos="fade-left")
@@ -498,7 +495,7 @@
 
       .row.justify-content-center.align-items-center.mb-5
         .col-lg-4.col-8.col-sm-6
-          img(src='@/assets/curso/temas/tema2/img16.png', alt='')
+          img(src='@/assets/curso/temas/tema2/img16.png')
         .col-lg-6
           .bgimg2
             SlyderA(tipo="b").p-3

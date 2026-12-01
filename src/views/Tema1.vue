@@ -9,7 +9,7 @@
 
       .row.justify-content-center.align-items-center.mb-5(data-aos="fade-left")
         .col-lg-4.col-8.col-sm-6
-          img(src="@/assets/curso/temas/tema1/img01.svg", alt="")
+          img(src="@/assets/curso/temas/tema1/img01.svg")
         .col-lg-8
           p Cualquier proyecto que se desee emprender, independiente del campo en el que se vaya a desarrollar, requiere una información inicial con datos que permitan conocer todos sus pormenores, para que quienes lo realicen tengan claridad total al respecto y puedan tomar decisiones con base en factores argumentados, y así se minimicen al máximo los riesgos.
           p Por consiguiente, el #[em brief] se convierte en la herramienta de información inicial para que el publicista y los creativos de la campaña puedan desarrollar las estrategias de comunicación, los conceptos creativos y las estructuras de los mensajes.
@@ -28,18 +28,18 @@
           p En muchos campos profesionales, se realiza un #[em brief] para iniciar los proyectos que se van a llevar cabo; por ejemplo, en el desarrollo de productos audiovisuales, en el diseño gráfico y en algunos procesos estratégicos empresariales.
           p Para el caso de la publicidad, no hay un modelo de #[em brief] estándar; sin embargo, hay un grupo de elementos que son indispensables y básicos en la estructura de este documento. Los cuales, se verán a continuación divididos en dos tipos de #[em brief] que se han creado para facilitar el proceso de diagnóstico y planeación de la comunicación:
         .col-lg-4.col-sm-7
-          img(src="@/assets/curso/temas/tema1/img02.svg", alt="")
+          img(src="@/assets/curso/temas/tema1/img02.svg")
 
-        .row.justify-content-start.mb-4(data-aos="zoom-in-left")
-          .col-sm-12.col-lg-7
-            .d-flex.align-items-center.mt-4
-              img.w-card-icon(src="@/assets/curso/temas/tema1/1.png")
-              h3.bg13.py-2.w-card-text #[em Brief] de primer contacto
+      .row.justify-content-start.mb-4(data-aos="zoom-in-left")
+        .col-sm-12.col-lg-7
+          .d-flex.align-items-center.mt-4
+            img.w-card-icon(src="@/assets/curso/temas/tema1/1.png")
+            h3.bg13.py-2.w-card-text #[em Brief] de primer contacto
       
 
       p El #[em brief] de primer contacto se elabora cuando una empresa contrata por primera vez a una agencia, asesor o #[em freelancer] publicitario. Este documento se caracteriza por ser más diagnóstico que estratégico, ya que su objetivo principal es permitir que quienes desarrollarán las estrategias de comunicación comprendan la compañía a través del análisis de las variables del mercado.
       p Este tipo de #[em brief] es más general, enfocándose en la empresa en su totalidad y no en un producto o servicio específico. En esta etapa, es crucial que quienes realizan el estudio obtengan un conocimiento amplio y profundo de la empresa.
-
+      p Le invitamos a consultar atentamente el video que se presenta a continuación, el cual explica de manera clara los elementos fundamentales que debe contener un #[em brief] publicitario.
       figure.mb-5
         .video
           iframe(width="560" height="315" src="https://www.youtube.com/embed/MrwV11u-FW8" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen)
@@ -48,7 +48,7 @@
       h3 Elementos del #[em brief] de primer contacto
       .row.justify-content-center.align-items-center.mb-5
         .col-lg-4.col-8.col-sm-4
-          img(src="@/assets/curso/temas/tema1/img03.svg", alt="")
+          img(src="@/assets/curso/temas/tema1/img03.svg")
           .py-2
         .col-lg-8.col-sm-7.col-10
           SlyderF.mb-5(columnas="col-lg-6 col-xl-6")(data-aos="zoom-in-left")
@@ -294,7 +294,7 @@
                 .col-md-2.mb-4.mb-md-0.col-3
                   img(src="@/assets/curso/temas/tema1/law8.svg")
                 .col-md-10.mb-4.mb-md-0
-                  p #[b #[em Reason to believe:]] conocida también como #[em reason why] (la razón del por qué). Se refiere al motivo por la que el consumidor va a decidirse por el producto que se está promocionando, por qué debe creer que es mejor que el de la competencia.
+                  p #[b #[em Reason to believe:]] conocida también como #[em reason why] (la razón del porqué). Se refiere al motivo por la que el consumidor va a decidirse por el producto que se está promocionando, por qué debe creer que es mejor que el de la competencia.
           .col-md-4.mb-4.mb-md-0.col-8
             img(src="@/assets/curso/temas/tema1/img09.png")
         
