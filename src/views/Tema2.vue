@@ -284,7 +284,7 @@
                   | Edad: 20 a 30 años
               li    
                   | Estrato: 1 al 3
-            p De acuerdo con los datos de la Figura 2, el total del este mercado potencial es de 732.813:
+            p De acuerdo con los datos de la tabla 2, el total del este mercado potencial es de 732.813:
             p El dato resultó de la suma de los valores de la columna Mujeres que están sombreados, para el caso se tomaron los quinquenios 20-24 y 25-29.
             p Para hallar el estrato, basta con tomar la información de la Figura 4. Los estratos 1, 2 y 3 suman el 90,6 % de la población, esto da como resultado un total de 663.929 mujeres.
             p El 90,6 % de 732.813 es 663.929.
