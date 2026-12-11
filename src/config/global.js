@@ -267,7 +267,7 @@ export default {
         },
         {
           nombre: 'Erika Fernanda Mejía Pinzón',
-          cargo: 'Evaluadora para contenidos inclusivos y accesibles',
+          cargo: 'Evaluadora Instruccional',
           centro: 'Centro Agroturístico - Regional Santander',
         },
       ],
